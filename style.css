@@ -20,3 +20,10 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 16px 40px
 footer a{margin:0 8px}
 .doc h2{margin-top:22px}
 .en{direction:ltr;text-align:left}
+.hero.small{padding:36px 16px 52px}.hero.small img{width:64px;height:64px;border-radius:16px}
+.hero.small h1{font-size:30px;line-height:1.5}.hero.small p{font-size:16px}
+.calc label{display:block;margin:10px 0;font-weight:600;color:var(--navy)}
+.calc input,.calc select{display:block;width:100%;margin-top:4px;padding:12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:17px;background:#fff}
+.res{margin-top:14px;padding:14px;border-radius:14px;background:var(--navy);color:#fff;text-align:center;font-size:18px}.res b{color:var(--gold2);font-size:26px}
+table{width:100%;border-collapse:collapse;margin:8px 0}th,td{border:1px solid var(--line);padding:8px;text-align:center}th{background:var(--bg)}
+.cta{border-color:var(--gold)}
